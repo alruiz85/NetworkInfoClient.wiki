@@ -5,7 +5,7 @@ NetworkInfoClient es una aplicación que actúa como cliente frente al servidor 
 
 El objetivo es establecer una comunicación con el servidor, enviar peticiones, en concreto "getRadio", y tras recibir la información mostrarla en pantalla.
 
-## Información
+## Código
 La aplicación se compone de dos clases, una es un JFrame, cuya principal misión es la de mostrar información en una pantalla de logs, y un par de botones para iniciar el cliente y enviar peticiones.
 
 La segunda clase extiende de Thread y se encarga de crear un socket para establecer la comunicación con el servidor.
