@@ -1,15 +1,17 @@
 # NetworkInfoClient
 
 ## Introducción
-NetworkInfoClient es una aplicación que actúa como cliente frente a la aplicación servidor [NetworkInfoServer](https://github.com/alruiz85/NetworkInfoServer).
+NetworkInfoClient es una aplicación que actúa como cliente frente al servidor [NetworkInfoServer](https://github.com/alruiz85/NetworkInfoServer).
 
-El objetivo de esta aplicación es, tras establecer la comunicación con el servidor, la de enviar peticiones, en concreto "getRadio", la cual devolverá información relativa a la telefonía del servidor, y mostrar dicha información en el cliente.
+El objetivo es establecer una comunicación con el servidor, enviar peticiones, en concreto "getRadio", y tras recibir la información mostrarla en pantalla.
 
-## Aplicación
+## Información
+La aplicación se compone de dos clases, una es un JFrame, cuya principal misión es la de mostrar información en una pantalla de logs, y un par de botones para iniciar el cliente y enviar peticiones.
 
-## Explicación código
+La segunda clase extiende de Thread y se encarga de crear un socket para establecer la comunicación con el servidor.
+Además incorpora un listener para mostrar en la vista los mensajes e información que llegan del servidor, y el método sendMessage nos permite enviar mensajes al servidor. 
 
 ## Funcionamiento
-Para probar ambas aplicaciones es necesario tener instalada la aplicación servidor en un teléfono móvil, y ejecutar el cliente en un ordenador.
+Leer en [NetworkInfoServer](https://github.com/alruiz85/NetworkInfoServer)
 
 
